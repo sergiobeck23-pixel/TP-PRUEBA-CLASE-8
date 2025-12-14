@@ -1,0 +1,103 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ /* tipografia */
+
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    font-family: "Roboto Condensed", sans-serif;
+    
+
+
+}
+
+.header{
+    margin: 0px;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    align-items: center;
+    
+}
+
+.header__content{
+    max-width: 1500px;
+    margin: 195px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.header__logo{
+    
+    align-items: center;
+    width: 160px;
+    height: 30px;
+    fill: #f51928;
+    cursor: pointer;
+}
+
+.bi-search{
+    color: rgb(255, 252, 252);
+    font-size: 20px;
+}
+
+.bi-search:hover{
+    color: red;
+
+}
+
+.header__nav{
+    height: 50px;
+    width: 435.914px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: white;
+}
+
+.header__ulti-div{
+    height: 50px;
+    width: 175px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;lenovo m10 fhd plus 2-1
+
+}
+
+.svg.icon:hover{
+    color: red;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    color: white;
+}
+li:hover {
+    cursor: pointer;
+    color: var(--color500);
+}
+
+.logo-persona-asus svg:hover path{
+    fill: red;
+
+}
+
+.divider-line{
+    width: 1px;
+    height:24px ;
+    background-color: rgb(85, 82, 82);
+    
+}
